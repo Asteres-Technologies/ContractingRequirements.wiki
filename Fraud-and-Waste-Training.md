@@ -39,5 +39,7 @@ Small businesses can prevent fraud by maintaining good recordkeeping, including 
 Government personnel can prevent fraud by ensuring open communication lines with contractors and awardees, following established rules and policies pertaining to the SBIR and STTR programs, and reviewing the work performed under the award and the contract terms of the award.
 
  SBIR awardees are required to provide certifications that the small business meets the size, ownership, and other requirements of the SBIR program at the time of award, after the award, and during the funding agreement lifecycle.
+
 ---
+
 Now that you have finished reading the material, test your knowledge at the [Fraud and Waste Awareness Test](Fraud-and-Waste-Awareness-Test).
