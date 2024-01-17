@@ -1,6 +1,6 @@
 ## WHAT IS FRAUD?
 
-**Fraud** is described as “any false representation about a material fact or any intentional deception designed to deprive the United States unlawfully of something of value or to secure from the United States a benefit, privilege, allowance, or consideration to which an individual or business is not entitled.”^[1] Fraud can be committed by government contractors and subcontractors, as well as by agency personnel. Within the SBIR/STTR programs, there are three points during the process where fraud can occur: 
+**Fraud** is described as **“any false representation about a material fact or any intentional deception designed to deprive the United States unlawfully of something of value or to secure from the United States a benefit, privilege, allowance, or consideration to which an individual or business is not entitled.”** Fraud can be committed by government contractors and subcontractors, as well as by agency personnel. Within the SBIR/STTR programs, there are three points during the process where fraud can occur: 
 1. During the application process
 2. Within the proposal itself
 3. During the time period in which the award is given
@@ -39,8 +39,5 @@ Small businesses can prevent fraud by maintaining good recordkeeping, including 
 Government personnel can prevent fraud by ensuring open communication lines with contractors and awardees, following established rules and policies pertaining to the SBIR and STTR programs, and reviewing the work performed under the award and the contract terms of the award.
 
  SBIR awardees are required to provide certifications that the small business meets the size, ownership, and other requirements of the SBIR program at the time of award, after the award, and during the funding agreement lifecycle.
-
 ---
-POWERED BY SBA
-14/1-2
-TO LEARN MORE ABOUT THIS TOPIC: [SBIR.GOV/TUTORIALS](https://sbir.gov/tutorials)
+Now that you have finished reading the material, test your knowledge at the [Fraud and Waste Awareness Test](Fraud-and-Waste-Awareness-Test).
