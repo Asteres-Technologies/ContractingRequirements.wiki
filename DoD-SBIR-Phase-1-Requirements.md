@@ -118,7 +118,7 @@ Delete this instruction page and begin the Technical Volume starting with the fo
 
     [Completion of this table and submission of the proposal constitutes signature for the information listed in the table above.]
 
-### Content of the Cost Volume (Volume 3)
+### Volume 3: Content of the Cost Volume
 Complete the Cost Volume using the online form on DSIP.
 - Direct Labor. Hourly wages of key personel excluding profitable rate.
 - Fringe Benefits. Include the cost of fringe benefits for all employees.
@@ -126,10 +126,10 @@ Complete the Cost Volume using the online form on DSIP.
 - Subcontractors, Consultants, and Partners. Only 1/3 of the contract value can be subcontracted. Subcontractors must be identified and broken down as detailed as our own cost volume.
 - Fees. 7% to 11% of the total cost of the project.
 
-### Company Commercialization Report (Volume 4)
+### Volume 4: Company Commercialization Report
 The Company Commercialization Report (CCR) allows companies to report funding outcomes resulting from prior SBIR and STTR awards. SBIR and STTR awardees are required by SBA to update and maintain their organization’s CCR on SBIR.gov. Commercialization information is required upon completion of the last deliverable under the funding agreement. Thereafter, SBIR and STTR awardees are requested to voluntarily update the information in the database annually for a minimum period of 5 years. 
 
-### Supporting Documents (Volume 5)
+### Volume 5: Supporting Documents
 Upload the following documents in DSIP:
 - **a.** Contractor Certification Regarding Provision of Prohibition on Contracting for Certain Telecommunications and Video Surveillance Services or Equipment (Attachment 1) **MANDATORY**
 - **b.** Disclosures of Foreign Affiliations or Relationships to Foreign Countries (Attachment 2) **MANDATORY**
@@ -183,7 +183,7 @@ Component-specific instructions for additional Volume 5 requirements.
 
 A completed proposal submission in DSIP does NOT indicate that the mandatory supporting documents have been uploaded. It is the responsibility of the proposing small business concern to ensure that the mandatory documents listed above have been uploaded and included with the proposal submission. Failure to include the mandatory documents may result in the proposal being rejected.
 
-### Fraud, Waste and Abuse Training (Volume 6)
+### Volume 6: Fraud, Waste and Abuse Training
 1. FWA training is a requirement for Phase I and Direct to Phase II proposals.
 2. The training provides information on what constitutes FWA in the SBIR/STTR program, the most common mistakes that lead to FWA, the penalties for such actions, and ways to prevent FWA in small business concerns.
 3. This training material is located in the Volume 6 section of the proposal submission module in the Defense SBIR/STTR Innovation Portal (DSIP).
