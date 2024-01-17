@@ -6,8 +6,8 @@
 #### Training
 - [Fraud and Waste Training](Fraud-and-Waste-Training)
 #### Self Testing
-- [Fraud Awareness Test](Fraud-and-Waste-Awareness-Test)
-- [Fraud Awareness Key](Fraud-and-Waste-Awareness-Test-Key)
+- [Fraud and Waste Awareness Test](Fraud-and-Waste-Awareness-Test)
+- [Fraud and Waste Awareness Key](Fraud-and-Waste-Awareness-Test-Key)
 #### External Materials
 - [DoD Submission Training Material](https://www.dodsbirsttr.mil/submissions/learning-support/training-materials)
 - [SBIR Tutorials](https://sbir.gov/tutorials)
