@@ -1,6 +1,7 @@
 ### Instructions
 - This test consists of 18 questions covering various aspects of fraud, particularly in relation to SBIR/STTR programs.
-- For each question, select the most appropriate answer by marking the checkbox.
+- For each question, select the most appropriate answer by writing the question number and letter on paper.
+- After you are done check the answer key [here.](Fraud-Awareness-Test-Key)
 
 #### Question 1
 What is the definition of fraud in the context of SBIR/STTR programs?
