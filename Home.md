@@ -3,13 +3,6 @@
 ## Introduction
 Welcome to the official Wiki of Asteres Technologies' Government Contracting Project Repository! This space serves as a comprehensive guide and resource center for all team members involved in our Small Business Innovation and Research (SBIR), Small Business Technology Transfer (STTR), and related government contracting standards from different departments. Our goal is to ensure a clear understanding of the processes, requirements, and best practices essential for successful project execution and compliance with SBIR, STTR standards.
 
-## Quick Navigation
-- **[DoD SBIR Phase I Template](link-to-phase-I-template-page)**
-- **[Contracting Standards and Guidelines](link-to-contracting-standards-page)**
-- **[Submission Procedures](link-to-submission-procedures-page)**
-- **[Compliance and Regulations](link-to-compliance-and-regulations-page)**
-- **[FAQs and Support](link-to-FAQs-and-support-page)**
-
 ## Repository Overview
 This repository is dedicated to housing critical documents, templates, and guidelines that align with all SBIR and STTR programs, but for now we have a focus on the DoD's USSF Component. We will expand the repository and it's templates as we participate in more proposal writing. This is a central hub for our team to access, contribute, and stay updated with the latest in contracting and project management practices specific to SBIR/STTR requirements across the agencies we apply too.
 
