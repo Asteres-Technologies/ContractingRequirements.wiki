@@ -29,7 +29,12 @@ Do not lock or encrypt the uploaded file. Do not include or embed active graphic
 
 Delete this instruction page and begin the Technical Volume starting with the following page.
 
-## [Title]
+### Volume 1: Cover Sheet
+- Include a brief technical abstract (max 200 words) describing the proposed R&D project and potential commercial applications.
+- Do not include proprietary or classified information.
+- If selected, the technical abstract and discussion may be publicly released on the Internet.
+- Modification of the cover sheet is allowed until the BAA closes.
+
 ### Volume 2: Technical Volume
 
 [Note: Remove the disclosure statement below if not applicable to your proposal. Refer to Instructions.]
