@@ -29,7 +29,7 @@ For new team members or those unfamiliar with SBIR processes, we recommend start
 We encourage team collaboration and contributions to this Wiki. If you have insights, updates, or additional resources that could benefit the team, please refer to our [Contribution Guidelines](link-to-contribution-guidelines-page).
 
 ## Need Help?
-If you have any questions or need assistance, please visit our [Support and FAQs](link-to-FAQs-and-support-page) page, or contact [Joshua Torgerson](https://github.com/jetorgy) or [Codie Petersen](https://github.com/Codie-Petersen).
+If you have any questions or need assistance, please visit our [Support and FAQs](link-to-FAQs-and-support-page) page, or contact [Joshua](https://github.com/jetorgy) or [Codie](https://github.com/Codie-Petersen).
 
 ## Stay Updated
 Keep an eye on this space for updates, new resources, and continuous improvements. Together, we'll strive for excellence in our SBIR endeavors and uphold the highest standards in our work.
