@@ -1,5 +1,5 @@
 ## Quick Navigation
-- **[DoD SBIR Phase I Requirements](https://github.com/Asteres-Technologies/ContractingRequirements/blob/main/government/DoD/SBIR_STTR/Phase_1.md)**
+- **[DoD SBIR Phase I Requirements](https://github.com/Asteres-Technologies/ContractingRequirements/wiki/DoD-SBIR-Phase-1-Requirements)**
 - **[Contracting Standards (Placeholder)](link-to-contracting-standards-page)**
 - **[Submission Procedures (Placeholder)](link-to-submission-procedures-page)**
 - **[Compliance and Regulations (Placeholder)](link-to-compliance-and-regulations-page)**
