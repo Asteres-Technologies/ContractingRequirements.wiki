@@ -9,6 +9,8 @@
 #### Self Testing
 - [Fraud and Waste Awareness Test](Fraud-and-Waste-Awareness-Test)
 - [Fraud and Waste Awareness Key](Fraud-and-Waste-Awareness-Test-Key)
+- [Funding Sources Legal Awareness Test](Funding-Sources-Legal-Awareness-Test)
+- [Funding Sources Legal Awareness Key](Funding-Sources-Legal-Awareness-Key)
 #### Forms and Certifications
 - [DoD SBIR/STTR Certification and Disclosure Forms](https://github.com/Asteres-Technologies/ContractingRequirements/tree/main/DoD%20Certification%20and%20Disclosure%20Forms)
 #### External Materials
