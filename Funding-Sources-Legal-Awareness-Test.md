@@ -32,21 +32,21 @@ What action can a Federal research agency take if an individual violates the dis
    - [ ] D. Promote the individual
 
 #### Question 5
-What is the term 'covered individual' defined as in the Act?
+What is the term **'covered individual'** defined as in the Act?
    - [ ] A. Any individual working in a federal agency
    - [ ] B. An individual contributing meaningfully to a research project and designated by the agency
    - [ ] C. A military officer
    - [ ] D. An elected official
 
 #### Question 6
-What does the term 'current and pending research support' include?
+What does the term **'current and pending research support'** include?
    - [ ] A. Only monetary resources
    - [ ] B. Resources with a direct financial benefit
-   - [ ] C. All resources, regardless of their nature, supporting the individual’s research
+   - [ ] C. All resources, regardless of their nature, supporting the individual's research
    - [ ] D. Support from federal agencies only
 
 #### Question 7
-What is the minimum annual extramural research expenditure for an agency to be considered a 'Federal research agency'?
+What is the minimum annual extramural research expenditure for an agency to be considered a **'Federal research agency'**?
    - [ ] A. $50,000,000
    - [ ] B. $100,000,000
    - [ ] C. $200,000,000
@@ -68,21 +68,21 @@ Under what condition can enforcement actions be taken against an entity?
 
 #### Question 10
 What should a Federal research agency provide to an individual or entity subject to enforcement action?
-    - [ ] A. A congratulatory letter
-    - [ ] B. A notice about the specific reason for the action
-    - [ ] C. A certificate of compliance
-    - [ ] D. A summary of the agency’s annual report
+   - [ ] A. A congratulatory letter
+   - [ ] B. A notice about the specific reason for the action
+   - [ ] C. A certificate of compliance
+   - [ ] D. A summary of the agency's annual report
 
 #### Question 11
-What does the term 'research and development award' refer to?
-    - [ ] A. A trophy given to the best researcher
-    - [ ] B. Financial assistance for administrative needs
-    - [ ] C. Support for carrying out research and development activities
-    - [ ] D. An award for lifetime achievement in research
+What does the term **'research and development award'** refer to?
+   - [ ] A. A trophy given to the best researcher
+   - [ ] B. Financial assistance for administrative needs
+   - [ ] C. Support for carrying out research and development activities
+   - [ ] D. An award for lifetime achievement in research
 
 #### Question 12
-What is included in 'in-kind contributions' as per the Act?
-    - [ ] A. Stock options
-    - [ ] B. Political endorsements
-    - [ ] C. Office or laboratory space, equipment, supplies, employees, or students
-    - [ ] D. Public recognition
+What is included in **'in-kind contributions'** as per the Act?
+   - [ ] A. Stock options
+   - [ ] B. Political endorsements
+   - [ ] C. Office or laboratory space, equipment, supplies, employees, or students
+   - [ ] D. Public recognition
