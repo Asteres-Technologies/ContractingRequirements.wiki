@@ -1,88 +1,128 @@
 ### Instructions
-- This test consists of 13 questions covering various aspects of funding source disclosure, particularly in relation to SBIR/STTR programs.
+- This test consists of 18 questions covering various aspects of fraud, particularly in relation to SBIR/STTR programs.
 - For each question, select the most appropriate answer by writing the question number and letter on paper.
-- After you are done check the answer key [here.](Funding-Sources-Legal-Awareness-Key)
+- After you are done check the answer key [here.](Fraud-and-Waste-Awareness-Test-Key)
 
 #### Question 1
-What is the primary purpose of the William M. (Mac) Thornberry National Defense Authorization Act for Fiscal Year 2021, Section 223?
-   - [ ] A. To provide guidelines for military operations
-   - [ ] B. To establish a new defense budget
-   - [ ] C. To set disclosure requirements for Federal research and development awards
-   - [ ] D. To reform educational systems
+What is the definition of fraud in the context of SBIR/STTR programs?
+- [ ] A) Any mistake made during the application process.
+- [ ] B) Deliberate misrepresentation or deception to gain unlawful advantage.
+- [ ] C) A failure to comply with federal cost principles.
+- [ ] D) None of the above.
 
 #### Question 2
-What must each covered individual disclose in their application for a research and development award?
-   - [ ] A. Personal biographical information
-   - [ ] B. The amount, type, and source of all current and pending research support
-   - [ ] C. A detailed project timeline
-   - [ ] D. The list of previous publications
+At which stages can fraud occur in the SBIR/STTR programs?
+- [ ] A) Only during the application process.
+- [ ] B) During the application process and within the proposal itself.
+- [ ] C) Throughout the entire program, including application, proposal, and award stages.
+- [ ] D) Only during the award stage.
 
 #### Question 3
-Who ensures that the requirements issued by Federal research agencies are consistent?
-   - [ ] A. The Secretary of Defense
-   - [ ] B. The Director of the Office of Science and Technology Policy
-   - [ ] C. The President of the United States
-   - [ ] D. The head of each Federal research agency
+Which of the following is an example of fraud during the application process?
+- [ ] A) Submitting a proposal to multiple agencies for non-duplicative research.
+- [ ] B) Submitting plagiarized proposals.
+- [ ] C) Submitting proposals with accurate information about the company and PI.
+- [ ] D) All of the above.
 
 #### Question 4
-What action can a Federal research agency take if an individual violates the disclosure requirements?
-   - [ ] A. Award a bonus
-   - [ ] B. Offer a public apology
-   - [ ] C. Reject the application
-   - [ ] D. Promote the individual
+False information about the company and the principal investigator in the proposal constitutes fraud.
+- [ ] True
+- [ ] False
 
 #### Question 5
-What is the term 'covered individual' defined as in the Act?
-   - [ ] A. Any individual working in a federal agency
-   - [ ] B. An individual contributing meaningfully to a research project and designated by the agency
-   - [ ] C. A military officer
-   - [ ] D. An elected official
+What type of fraud involves submitting false certifications about research eligibility and company capabilities?
+- [ ] A) Misuse of Award Funds
+- [ ] B) Misrepresentation of Expended Funds
+- [ ] C) Misrepresentations or Factual Omissions
+- [ ] D) Duplication of Funds
 
 #### Question 6
-What does the term 'current and pending research support' include?
-   - [ ] A. Only monetary resources
-   - [ ] B. Resources with a direct financial benefit
-   - [ ] C. All resources, regardless of their nature, supporting the individual’s research
-   - [ ] D. Support from federal agencies only
+Which type of fraud includes using SBIR funds for personal use?
+- [ ] A) Misrepresentation of Expended Funds
+- [ ] B) Misuse of Award Funds
+- [ ] C) Duplication of Funds
+- [ ] D) Research Recycling
 
 #### Question 7
-What is the minimum annual extramural research expenditure for an agency to be considered a 'Federal research agency'?
-   - [ ] A. $50,000,000
-   - [ ] B. $100,000,000
-   - [ ] C. $200,000,000
-   - [ ] D. $500,000,000
+What does 'duplication of funds' in fraud entail?
+- [ ] A) Receiving multiple awards for different research projects.
+- [ ] B) Using awarded funds for the exact purpose specified in the proposal.
+- [ ] C) Receiving multiple awards for the same research.
+- [ ] D) None of the above.
 
 #### Question 8
-Which of the following is NOT a consequence for failing to disclose required information?
-   - [ ] A. Termination of the research and development award
-   - [ ] B. Inclusion in the Federal Awardee Performance and Integrity Information System
-   - [ ] C. Increase in funding
-   - [ ] D. Referral to the Inspector General for further investigation
+What is the maximum prison time for the criminal law violation of Wire Fraud?
+- [ ] A) 5 years
+- [ ] B) 10 years
+- [ ] C) 15 years
+- [ ] D) 20 years
 
 #### Question 9
-Under what condition can enforcement actions be taken against an entity?
-   - [ ] A. The entity did not meet the requirements of subsection (a)(2)
-   - [ ] B. The entity has a high profit margin
-   - [ ] C. The entity is a multinational corporation
-   - [ ] D. The entity has more than 100 employees
+Civil liabilities for fraud can include treble damages. What does this mean?
+- [ ] A) Double the actual damages to the government.
+- [ ] B) Triple the actual damages to the government.
+- [ ] C) A fixed fine irrespective of the damages.
+- [ ] D) No financial penalties, only criminal charges.
 
 #### Question 10
-What should a Federal research agency provide to an individual or entity subject to enforcement action?
-    - [ ] A. A congratulatory letter
-    - [ ] B. A notice about the specific reason for the action
-    - [ ] C. A certificate of compliance
-    - [ ] D. A summary of the agency’s annual report
+What is a consequence of being convicted of fraud in relation to SBIR/STTR programs?
+- [ ] A) Award of a certificate of recognition.
+- [ ] B) Debarment from receiving federal contracts or subcontracts.
+- [ ] C) Automatic approval for future funding.
+- [ ] D) None of the above.
 
 #### Question 11
-What does the term 'research and development award' refer to?
-    - [ ] A. A trophy given to the best researcher
-    - [ ] B. Financial assistance for administrative needs
-    - [ ] C. Support for carrying out research and development activities
-    - [ ] D. An award for lifetime achievement in research
+Which of the following is an indicator of fraud in the SBIR/STTR programs?
+- [ ] A) Exceptional performance.
+- [ ] B) Meeting all eligibility requirements.
+- [ ] C) Substandard performance.
+- [ ] D) Timely project completion.
 
 #### Question 12
-What is included in 'in-kind contributions' as per the Act?
-    - [ ] A. Stock options
-    - [ ] B. Political endorsements
-    - [ ] C. Office or laboratory space, equipment, supplies, employees, or students
-    - [ ] D. Public recognition
+Submitting identical deliverables for work that is supposed to be separate is considered fraud.
+- [ ] True
+- [ ] False
+
+#### Question 13
+How can small businesses prevent fraud in SBIR/STTR programs?
+- [ ] A) By avoiding keeping financial records and timesheets.
+- [ ] B) Through good recordkeeping, including maintaining financial receipts and invoices.
+- [ ] C) By limiting communication with government personnel.
+- [ ] D) None of the above.
+
+#### Question 14
+Government personnel can prevent fraud by:
+- [ ] A) Ignoring established rules and policies of the SBIR and STTR programs.
+- [ ] B) Ensuring open communication lines with contractors and awardees.
+- [ ] C) Not reviewing the work performed under the award.
+- [ ] D) All of the above.
+
+#### Question 15
+Small businesses are required to provide certifications about their size and ownership:
+- [ ] A) Only at the time of award.
+- [ ] B) Before, during, and after the award.
+- [ ] C) Only after the award.
+- [ ] D) At no point; it's not
+
+ required.
+
+#### Question 16
+What is considered a misuse of award funds?
+- [ ] A) Using funds to pay for the funded research.
+- [ ] B) Funneling SBIR funds to personal accounts.
+- [ ] C) Following the budget outlined in the proposal.
+- [ ] D) None of the above.
+
+#### Question 17
+Which of the following is not an example of fraud?
+- [ ] A) Submitting accurate labor rates.
+- [ ] B) Falsifying letters of support.
+- [ ] C) Submitting duplicate proposals for overlapping research.
+- [ ] D) Using funds for personal reasons.
+
+#### Question 18
+Preventing fraud in SBIR/STTR programs requires:
+- [ ] A) Keeping poor documentation and records.
+- [ ] B) Regular project status updates.
+- [ ] C) Avoiding communication with government officials.
+- [ ] D) Non-compliance with federal cost principles.
