@@ -5,6 +5,7 @@
 - [DoD Submission Training Material](https://www.dodsbirsttr.mil/submissions/learning-support/training-materials)
 #### Training
 - [Fraud and Waste Training](Fraud-and-Waste-Training)
+- [Disclosure of Funding Training](Disclosure-of-Funding-Sources-Training)
 #### Self Testing
 - [Fraud and Waste Awareness Test](Fraud-and-Waste-Awareness-Test)
 - [Fraud and Waste Awareness Key](Fraud-and-Waste-Awareness-Test-Key)
