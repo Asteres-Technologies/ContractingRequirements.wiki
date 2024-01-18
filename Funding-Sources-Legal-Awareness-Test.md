@@ -1,3 +1,8 @@
+### Instructions
+- This test consists of 13 questions covering various aspects of funding source disclosure, particularly in relation to SBIR/STTR programs.
+- For each question, select the most appropriate answer by writing the question number and letter on paper.
+- After you are done check the answer key [here.](Funding-Sources-Legal-Awareness-Key)
+
 1. What is the primary purpose of the William M. (Mac) Thornberry National Defense Authorization Act for Fiscal Year 2021, Section 223?
    - [ ] A. To provide guidelines for military operations
    - [ ] B. To establish a new defense budget
